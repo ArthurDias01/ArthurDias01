@@ -187,7 +187,12 @@ Someone who has started programming with Fortran (2010) for Aerospace engineerin
 
 <br>
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=ArthurDias01&theme=1)](https://git-wrapped.com/profiles/ArthurDias01?theme=1)
+<a href="https://git-wrapped.com/2026/ArthurDias01"><img src="https://git-wrapped.com/api/github/wrapped-card?username=ArthurDias01&theme=0" alt="@ArthurDias01's GitHub Wrapped 2026" width="600" >
+<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/2398e0ee-3517-4e61-b5c3-b508b23d6041" />
+</a>
+
+
+
 
 <br>
 
