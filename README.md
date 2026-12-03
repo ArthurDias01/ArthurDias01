@@ -187,6 +187,11 @@ Someone who has started programming with Fortran (2010) for Aerospace engineerin
 
 <br>
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=ArthurDias01&theme=1)](https://git-wrapped.com/profiles/ArthurDias01?theme=1)
+
+<br>
+
+
 ## Latest work: 
 
 SWE - Silicon Data - [SiliconData](https://silicondata.com) <br>
